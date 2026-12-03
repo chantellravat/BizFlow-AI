@@ -1,0 +1,16 @@
+{
+  "project": "BizFlow AI",
+  "model": "TF-IDF + Logistic Regression",
+  "dataset_rows": 1200,
+  "training_rows": 960,
+  "testing_rows": 240,
+  "test_accuracy": 1.0,
+  "categories": [
+    "Customer Support",
+    "Finance",
+    "Inventory",
+    "Operations",
+    "Sales"
+  ],
+  "note": "Synthetic template-generated dataset; 100% held-out accuracy is not evidence of real-world performance."
+}
