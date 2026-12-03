@@ -1,0 +1,18 @@
+{
+  "project": "BizFlow AI",
+  "model": "Word + character TF-IDF with Logistic Regression",
+  "dataset_rows": 1500,
+  "training_rows": 1200,
+  "testing_rows": 300,
+  "test_accuracy": 1.0,
+  "categories": [
+    "Customer Support",
+    "Finance",
+    "Inventory",
+    "Operations",
+    "Sales"
+  ],
+  "targeted_finance_test_prediction": "Finance",
+  "targeted_finance_test_confidence": 0.975187865300741,
+  "note": "Synthetic varied-template dataset. Held-out results are still not evidence of real-world performance; validate with representative consented data before deployment."
+}
